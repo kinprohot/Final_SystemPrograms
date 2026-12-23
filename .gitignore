@@ -33,7 +33,7 @@ dist/
 *.su
 *.idb
 *.pdb
-core
+/core
 core.*
 vgcore.*
 valgrind-out.txt
